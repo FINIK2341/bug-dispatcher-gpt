@@ -1,0 +1,16 @@
+﻿case_id,input_text,expected_backend,expected_priority,has_screenshot,source_bug_id,comment
+T-001,REC.Звонки // Сервис.Баги - Сокол. Смена модели для service_base на 5.1,calls-recognition,P1,unknown,AISM-2665,ключевое слово: rec.звонки
+T-002,"REC.Звонки // Сервис - (ч2) Убрать ""мусорные"" звонки в группах оповещений (звонки-напоминания))",notifications-service,P1,unknown,AISM-2664,ключевое слово: оповещ
+T-003,REC.Звонки // Продажи.Чек-листы - ГК Атланта. Миграция слотов чек-листов ОП,calls-recognition,P2,unknown,AISM-2661,ключевое слово: rec.звонки
+T-004,REC.Звонки // Продажи.Чек-листы - Трансфор. Миграция слотов чек-листов ОП,calls-recognition,P2,unknown,AISM-2657,ключевое слово: rec.звонки
+T-005,REC. Звонки // Datalens. Запретить кэширование у редиректа на Datalens,auth-service,P3,unknown,AISM-2655,ключевое слово: jwt
+T-006,sptt // Интеграция с Дом.ру,telephony-integration,P1,unknown,AISM-2653,ключевое слово: телефони
+T-007,Боравто LADA Ставрополь - менеджеры/отчет,report-engine,P1,unknown,AISM-2651,ключевое слово: отчет
+T-008,REC.Звонки // Продажи.Чек-листы - Сокол. Миграция слотов чек-листов ОП и КЦ,calls-recognition,P1,unknown,AISM-2647,ключевое слово: rec.звонки
+T-009,SpTT. DataTransfer. Не обновились данные по пользователям,sptt-service,P3,unknown,AISM-2642,ключевое слово: sptt
+T-010,Datalens. SpTT. Добавить два новых индекса,sptt-service,P3,unknown,AISM-2641,ключевое слово: sptt
+T-011,SpTT. Snapshot обработки Чеклиста,sptt-service,P1,unknown,AISM-2640,ключевое слово: sptt
+T-012,REC.Звонки // SpTT - Распознавание всех участников звонка,sptt-service,P1,unknown,AISM-2638,ключевое слово: sptt
+T-013,REC.Звонки//Сервис - Сокол.Добавление менеджеров,telephony-integration,P3,unknown,AISM-2630,ключевое слово: астериск
+T-014,REC.Звонки//Продажи - Сокол.Проверка/добавление менеджеров,calls-recognition,P3,unknown,AISM-2629,ключевое слово: rec.звонки
+T-015,"Гарант-моторс Джетур и ГАЗ - нет звонков, проблема с Астериск",notifications-service,P1,unknown,AISM-2626,ключевое слово: оповещ

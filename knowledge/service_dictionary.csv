@@ -1,0 +1,11 @@
+﻿service,команда,ключевые_слова,категория_по_умолчанию,исполнитель_по_умолчанию
+calls-recognition,REC / calls,"REC.Звонки, звонки, слоты, service_base, service_logic, промпт, чек-лист, распознавание, красные звонки, группы звонков",Данные,backend
+report-engine,Reporting / DataLens,"DataLens, отчет, отчёт, сводный отчет, вью, view, индекс, дашборд",Данные,backend
+sptt-service,SpTT,"SpTT, Snapshot, DataTransfer, обработка чеклиста, пользователи, таблицы",Данные,backend
+telephony-integration,Telephony integrations,"Asterisk, телефония, Дом.ру, Мегафон, era_calls, аудиофайл, звонки не приходят",Интеграция,backend
+upsell-service,REC.Допродажи,"REC.Допродажи, допродажи, воронка, заявка, профиль клиента, посадка, админка",Данные,backend
+auth-service,Auth,"авторизация, JWT, логин, пароль, доступ, каналы",Доступ,backend
+notifications-service,Notifications,"оповещение, уведомление, дубли оповещений, отправка рабочих листов, SMS, push",Интеграция,backend
+content-service,Content / frontend,"контент, логотип, домен, spsbo.ru, страница, лендинг",UI,frontend
+chat-service,Chat,"чат, чаты, визитка",UI,frontend
+manager-directory,Data / analyst,"менеджеры, сотрудники, распознавание менеджеров, справочник сотрудников",Данные,analyst
