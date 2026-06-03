@@ -1,0 +1,8 @@
+Обновление bgs_history.csv и service_dictionary.csv
+- AISM-2645: backend заменён на "справочник менеджеров", needs_review=no.
+- AISM-2628: удалён из bgs_history.csv как задача, не баг.
+- AISC-1980: backend заменён на "SPTT (speech_to_text)", исполнитель backend, needs_review=no.
+- AISC-1978: backend заменён на "SPTT (speech_to_text)", исполнитель backend, needs_review=no.
+- AISC-1974: удалён из bgs_history.csv.
+- Все старые строки с sptt-service приведены к единому названию "SPTT (speech_to_text)".
+- Все старые строки с manager-directory приведены к единому названию "справочник менеджеров".
